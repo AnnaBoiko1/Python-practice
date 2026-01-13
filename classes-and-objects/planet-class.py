@@ -22,7 +22,7 @@ class Planet:
     def __str__(self):
         return f'Planet: {self.name} | Type: {self.planet_type} | Star: {self.star}'
 
-planet_1 = Planet('Earth','Earth','Sun' )
+planet_1 = Planet('Earth','Rocky','Sun' )
 planet_2 = Planet('Saturn', 'Giant', 'Sun')
 planet_3 = Planet('Mercury','Sub-Earth','Sun' )
 
@@ -33,7 +33,3 @@ print(planet_3)
 print(planet_1.orbit())
 print(planet_2.orbit())
 print(planet_3.orbit())
-
-
-
-        
